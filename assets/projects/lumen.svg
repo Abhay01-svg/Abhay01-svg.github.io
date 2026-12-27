@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img">
+  <title>LUMEN 3D drone choreography illustration</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10203a"/><stop offset="1" stop-color="#152a39"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#76d9e8" stop-opacity=".35"/><stop offset="1" stop-color="#8f9eff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="720" height="360" fill="url(#bg)"/>
+  <ellipse cx="360" cy="184" rx="214" ry="145" fill="url(#glow)"/>
+  <g fill="none" stroke="#7fd8e9" stroke-opacity=".35">
+    <path d="m211 236 149-86 149 86-149 75zM211 236V142l149-85 149 85v94m-149-85v160"/>
+    <path d="m211 142 149 94 149-94m-298 94 149-96 149 96"/>
+  </g>
+  <g fill="#90dbf2" stroke="#d4f5ff" stroke-opacity=".4">
+    <circle cx="211" cy="142" r="6"/><circle cx="360" cy="57" r="6"/><circle cx="509" cy="142" r="6"/>
+    <circle cx="211" cy="236" r="6"/><circle cx="360" cy="150" r="7"/><circle cx="509" cy="236" r="6"/>
+    <circle cx="286" cy="189" r="5"/><circle cx="434" cy="189" r="5"/><circle cx="360" cy="311" r="5"/>
+  </g>
+  <path d="M167 290q37 17 74 0t74 0 74 0 74 0 74 0" fill="none" stroke="#b8a5ff" stroke-width="2" stroke-opacity=".7"/>
+</svg>

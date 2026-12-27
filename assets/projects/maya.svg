@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img">
+  <title>MAYA personal assistant illustration</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#151a38"/><stop offset="1" stop-color="#102534"/></linearGradient>
+    <radialGradient id="core"><stop stop-color="#b9a7ff" stop-opacity=".55"/><stop offset="1" stop-color="#76d9e8" stop-opacity=".05"/></radialGradient>
+  </defs>
+  <rect width="720" height="360" fill="url(#bg)"/>
+  <circle cx="360" cy="180" r="128" fill="url(#core)"/>
+  <circle cx="360" cy="180" r="70" fill="#111729" stroke="#a99bff" stroke-opacity=".75"/>
+  <path d="M331 189c4-26 13-38 29-38s25 12 29 38" fill="none" stroke="#84ddec" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="340" cy="169" r="4" fill="#e4dcff"/><circle cx="380" cy="169" r="4" fill="#e4dcff"/>
+  <g fill="none" stroke="#80c7ff" stroke-opacity=".65">
+    <path d="M220 107h87q14 0 14 14v28q0 14-14 14h-37l-22 19v-19h-28q-14 0-14-14v-28q0-14 14-14z"/>
+    <path d="M413 190h71q14 0 14 14v22q0 14-14 14h-19l-19 17v-17h-33q-14 0-14-14v-22q0-14 14-14z"/>
+  </g>
+  <g fill="#a99bff"><circle cx="246" cy="142" r="4"/><circle cx="263" cy="142" r="4"/><circle cx="280" cy="142" r="4"/></g>
+  <path d="M360 81V55m0 250v-26M210 180h-30m360 0h-30" stroke="#b5a8ff" stroke-opacity=".62"/>
+  <circle cx="360" cy="50" r="5" fill="#80c7ff"/><circle cx="360" cy="310" r="5" fill="#80c7ff"/>
+</svg>

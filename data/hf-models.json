@@ -1,0 +1,29 @@
+{
+  "source": "Owner-provided fallback inventory; not live-verified in this environment",
+  "lastSuccessfulSync": null,
+  "models": [
+    { "id": "Abhayn01/ARKA-SLM-V1", "generation": "ARKA V1", "kind": "Base model" },
+    { "id": "Abhayn01/ARKA-SLM-V1-Instruction-25K-v1", "generation": "ARKA V1", "kind": "Fine-tuned model" },
+    { "id": "Abhayn01/ARKA-SLM-V1-Weakness-Repair-LoRA", "generation": "ARKA V1", "kind": "LoRA adapter" },
+    { "id": "Abhayn01/ARKA-SLM-V1-Prose-Poetry-Grammar-LoRA", "generation": "ARKA V1", "kind": "LoRA adapter" },
+    { "id": "Abhayn01/ARKA-SLM-V1-General-LoRA", "generation": "ARKA V1", "kind": "LoRA adapter" },
+    { "id": "Abhayn01/arka-advanced-slm-base-v2", "generation": "ARKA V2", "kind": "Base model" },
+    { "id": "Abhayn01/Arka-Specialist-V2-48k-Base", "generation": "ARKA V2", "kind": "Base model" },
+    { "id": "Abhayn01/arka-v2-tokenizer-64k", "generation": "ARKA V2", "kind": "Tokenizer asset" },
+    { "id": "Abhayn01/ARKA-v3", "generation": "ARKA V3", "kind": "Base model" },
+    { "id": "Abhayn01/ARKA-v3-Base-CPT", "generation": "ARKA V3", "kind": "Continued-pretraining model" },
+    { "id": "Abhayn01/ARKA-v3-Multilingual-Pretrain", "generation": "ARKA V3", "kind": "Experimental variant" },
+    { "id": "Abhayn01/ARKA-Best-16650", "generation": "ARKA V3 / experimental", "kind": "Checkpoint" },
+    { "id": "Abhayn01/ARKA-Best-Soup-136", "generation": "ARKA V3 / experimental", "kind": "Checkpoint / model soup" },
+    { "id": "Abhayn01/ARKA-v8-GRPO-on-v7-1000", "generation": "ARKA V3 / experimental", "kind": "GRPO experiment" },
+    { "id": "Abhayn01/ARKA-Best-16650-V14", "generation": "ARKA V3 / experimental", "kind": "Checkpoint" },
+    { "id": "Abhayn01/ARKA-Best-16650-V15", "generation": "ARKA V3 / experimental", "kind": "Checkpoint" },
+    { "id": "Abhayn01/ARKA-Best-16650-V17-Mega", "generation": "ARKA V3 / experimental", "kind": "Checkpoint" },
+    { "id": "Abhayn01/ARKA-V18-SFT-500", "generation": "ARKA V3 / experimental", "kind": "Fine-tuned model" },
+    { "id": "Abhayn01/ARKA-V18-GRPO-Step6000-Backup", "generation": "ARKA V3 / experimental", "kind": "Checkpoint" },
+    { "id": "Abhayn01/ARKA-V19-Clean-200K", "generation": "ARKA V3 / experimental", "kind": "Experimental variant" },
+    { "id": "Abhayn01/ARKA-V20-Clean-20K-1024", "generation": "ARKA V3 / experimental", "kind": "Experimental variant" },
+    { "id": "Abhayn01/ARKA-Mini-GRPO", "generation": "ARKA V3 / experimental", "kind": "GRPO experiment" },
+    { "id": "Abhayn01/ARKA-V21-EvalAligned", "generation": "ARKA V3 / experimental", "kind": "Fine-tuned / evaluation-aligned model" }
+  ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img">
+  <title>MIZU desktop companion illustration</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#16233b"/><stop offset="1" stop-color="#191c37"/></linearGradient>
+    <radialGradient id="drop"><stop stop-color="#a8d7ff" stop-opacity=".45"/><stop offset="1" stop-color="#a99bff" stop-opacity=".05"/></radialGradient>
+  </defs>
+  <rect width="720" height="360" fill="url(#bg)"/>
+  <circle cx="358" cy="178" r="134" fill="url(#drop)"/>
+  <path d="M360 76c-37 47-76 91-76 133a76 76 0 0 0 152 0c0-42-39-86-76-133z" fill="#151d32" stroke="#9bcfff" stroke-opacity=".75" stroke-width="2"/>
+  <path d="M332 205q28 26 56 0" fill="none" stroke="#a99bff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="339" cy="181" r="5" fill="#d9eaff"/><circle cx="381" cy="181" r="5" fill="#d9eaff"/>
+  <g fill="none" stroke="#89caff" stroke-opacity=".55">
+    <circle cx="185" cy="126" r="24"/><circle cx="535" cy="121" r="18"/><circle cx="514" cy="251" r="22"/><circle cx="206" cy="254" r="16"/>
+    <path d="m209 137 77 30m247-35-97 35m66 66-71-25m-229 31 76-31"/>
+  </g>
+  <g fill="#a99bff"><circle cx="185" cy="126" r="5"/><circle cx="535" cy="121" r="4"/><circle cx="514" cy="251" r="5"/><circle cx="206" cy="254" r="4"/></g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img">
+  <title>ARKA language model research illustration</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#161735"/><stop offset="1" stop-color="#101c31"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#a99bff" stop-opacity=".5"/><stop offset="1" stop-color="#a99bff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="720" height="360" fill="url(#bg)"/>
+  <circle cx="360" cy="176" r="155" fill="url(#glow)"/>
+  <g fill="none" stroke="#9eabff" stroke-opacity=".48">
+    <path d="M170 100h110v44H170zM280 100h160v44H280zM440 100h110v44H440z"/>
+    <path d="M170 158h110v44H170zM280 158h160v44H280zM440 158h110v44H440z"/>
+    <path d="M170 216h110v44H170zM280 216h160v44H280zM440 216h110v44H440z"/>
+    <path d="M225 122h110m110 0h-55M225 180h110m110 0h-55M225 238h110m110 0h-55" stroke="#a99bff" stroke-width="2"/>
+  </g>
+  <g fill="#a99bff"><circle cx="225" cy="122" r="4"/><circle cx="390" cy="122" r="4"/><circle cx="335" cy="180" r="4"/><circle cx="445" cy="238" r="4"/></g>
+  <path d="M360 75v-23m0 256v-23M142 180h-24m488 0h-24" stroke="#80c7ff" stroke-opacity=".7"/>
+  <circle cx="360" cy="180" r="6" fill="#80c7ff"/>
+</svg>

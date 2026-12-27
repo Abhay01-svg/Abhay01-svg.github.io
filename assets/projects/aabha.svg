@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img">
+  <title>AABHA full-screen desktop companion concept illustration</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10172e"/><stop offset="1" stop-color="#191a35"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#a99bff" stop-opacity=".43"/><stop offset="1" stop-color="#a99bff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="720" height="360" fill="url(#bg)"/>
+  <circle cx="360" cy="178" r="152" fill="url(#glow)"/>
+  <circle cx="360" cy="178" r="88" fill="none" stroke="#a99bff" stroke-opacity=".22"/>
+  <circle cx="360" cy="178" r="64" fill="#13182b" stroke="#b5a4ff" stroke-opacity=".75"/>
+  <path d="M323 184q37-48 74 0-37 48-74 0z" fill="none" stroke="#83d8e6" stroke-width="2"/>
+  <circle cx="360" cy="184" r="11" fill="#a99bff"/>
+  <g stroke="#8dcfff" stroke-opacity=".62"><path d="M360 75v-26m0 258v-26M257 178h-28m262 0h-28M287 105l-20-20m166 166-20-20M433 105l20-20m-166 166-20 20"/></g>
+  <g fill="#8dcfff"><circle cx="360" cy="44" r="5"/><circle cx="360" cy="312" r="5"/><circle cx="220" cy="178" r="5"/><circle cx="500" cy="178" r="5"/></g>
+</svg>

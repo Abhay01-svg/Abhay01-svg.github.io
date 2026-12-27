@@ -19,6 +19,19 @@ The root `index.html` is the entry point; `404.html` provides a custom not-found
 - Edit content in [`index.html`](index.html) and presentation in [`css/style.css`](css/style.css).
 - Store portfolio assets in [`assets/`](assets/). The MIZU card uses an actual project screenshot; ARKA and AVYRA preview areas explicitly say when media is unavailable.
 - Add verified model details to ARKA when they are available. Update the LinkedIn and email placeholders in `index.html` when the real contact details are ready.
+- Maintain the Hugging Face fallback inventory in [`data/hf-models.json`](data/hf-models.json) and [`data/hf-datasets.json`](data/hf-datasets.json). These files contain repository IDs supplied for the portfolio; unverified metadata is intentionally omitted.
+
+## Hugging Face catalog behavior
+
+The static site loads the local model and dataset JSON first, then may request public Hugging Face metadata from the browser. The catalog remains usable if those requests fail:
+
+- Successful live metadata is stored in browser `localStorage`; no token or backend is used.
+- Fresh data is reused for 12 hours. Automatic API attempts are limited to once per 24 hours, including after a network or DNS failure.
+- A manual refresh has a 15-minute cooldown. Network/DNS errors are not retried; a single delayed retry is allowed only for HTTP 429 or server-error responses.
+- Empty or failed API results never replace the local inventory. Download counts, task, tags, architecture, dataset purpose, and row counts appear only when returned by public metadata.
+- If live synchronization has never succeeded, the page says so rather than presenting the local data as live.
+
+Serve the repository over HTTP while developing (for example, `python3 -m http.server 8000`) because browsers do not fetch local JSON files from `file://` pages.
 
 ## Projects documented
 

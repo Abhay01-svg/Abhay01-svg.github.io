@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img">
+  <title>AbhayAvatar character-generation research illustration</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#211931"/><stop offset="1" stop-color="#132139"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#be9cff" stop-opacity=".4"/><stop offset="1" stop-color="#be9cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="720" height="360" fill="url(#bg)"/>
+  <ellipse cx="357" cy="181" rx="174" ry="147" fill="url(#glow)"/>
+  <path d="M292 274v-30c-22-17-35-46-35-79 0-49 37-89 84-89s84 40 84 89c0 33-13 62-35 79v30" fill="#171c2f" stroke="#c1a4ff" stroke-opacity=".8" stroke-width="2"/>
+  <path d="M286 164q10-70 55-70 48 0 56 70-18-23-56-23t-55 23z" fill="#343050" stroke="#c1a4ff" stroke-opacity=".58"/>
+  <path d="M323 187h1m36 0h1m-30 27q10 8 20 0" stroke="#9dd8fa" stroke-width="4" stroke-linecap="round"/>
+  <g fill="none" stroke="#7bd3e1" stroke-opacity=".7">
+    <path d="m470 106 54 31v62l-54 31-54-31v-62z"/><path d="m470 106 1 62 53 31m-54-31-54 31m54-31 54-31m-54 31-54-31m54 31v62"/>
+  </g>
+  <circle cx="470" cy="168" r="5" fill="#b9a6ff"/>
+</svg>

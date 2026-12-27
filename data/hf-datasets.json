@@ -1,0 +1,14 @@
+{
+  "source": "Owner-provided fallback inventory; dataset-card metadata not live-verified in this environment",
+  "lastSuccessfulSync": null,
+  "datasets": [
+    { "id": "Abhayn01/ARKA-V22-PyMulti-Data" },
+    { "id": "Abhayn01/ARKA-V21-EvalAligned-Data" },
+    { "id": "Abhayn01/hindi-cpt-dataset" },
+    { "id": "Abhayn01/bengali-cpt-dataset" },
+    { "id": "Abhayn01/ARKA-V20-Clean-20K-1024-Data" },
+    { "id": "Abhayn01/ARKA-V19-Clean-200K-Data" },
+    { "id": "Abhayn01/ARKA-V18-Distill-200K-Data" },
+    { "id": "Abhayn01/ARKA-V17-Mega-Data" }
+  ]
+}
